@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="description" content="Trabajando con JavaScript">
+        <meta name="description" content="JavaScript, UFG, Diego Alejandro Durán Domínguez">
+        <meta name="author" content="Diego Alejandro Durán Domínguez">
+        <meta name="copyright" content="2026 JJCF">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="shortcut icon" href="./media/logo/jslogo.png" type="x-icon">
+        <title>Practica con JavaScript CG100122</title>
+        <link rel="stylesheet" href="./css/style.css">
+    </head>
+    <body>
+        <div id="banner"></div>
+
+        <div id="mensajito">
+            Hola, Este es un mensaje de la pagina
+            <p data-identificador="Submensaje1">Hola, este es el primer parrafo dentro del div</p>
+            <p data-identificador="Submensaje2">Hola, este es el segundo parrafo dentro del div</p>
+            <p data-identificador="Submensaje3">Hola, este es el tercero parrafo dentro del div</p>
+        </div>
+
+        <div id="sumatoria">
+            <input type="number" name="primer_sumando" id="primer_sumando" value="1.55" max="10" min="0" step="0.01" />
+            <input type="number" name="segundo_sumando" id="segundo_sumando" value="1.55" max="10" min="0" step="0.01" />
+            <div id="resultado">
+                <button onclick="calcular('primer_sumando','segundo_sumando','salida');">calcular</button>
+                <br />
+                <outpout id="salida"></outpout>
+            </div>
+        </div>
+
+        <button id="btn_crear_elemento" onclick="crearElemento();">Crear Imagenes</button>
+
+        <div id="lienzo">
+
+        </div>
+
+        <script src="js/scripts.js"></script>
+    </body>
+</html>
